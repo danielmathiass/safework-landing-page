@@ -18,6 +18,8 @@ Use `SafeWork_Identidade_Visual_Design_System.md` as the visual source of truth.
 
 Do not show page-level section numbers such as `01–09`. Center the main text throughout the landing page—including headings, descriptions, lists, cards, and editorial statements—within consistent readable widths, especially on mobile, so headings do not overflow or break awkwardly.
 
+Keep every primary page heading explicitly centered within its own readable max-width, including the hero `h1` and all section `h2` headings; use balanced line wrapping for multi-line titles.
+
 Keep the current landing-page journey focused on: Hero, Problema, Impacto/dados reais, Solução, Como funciona, Benefícios, Sobre, final CTA, and footer. The header order is Problema, Solução, Como funciona, Benefícios, and Sobre, followed by the WhatsApp CTA. Do not reintroduce the removed Diferenciais, Outputs, Valor financeiro, Implementação, or Setores sections unless explicitly requested.
 
 Keep the hero, its interactive grid, and its content at a minimum height of `100svh` on every breakpoint so the first viewport is fully composed by the hero and does not reveal the following section.

@@ -176,14 +176,16 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 .hero h1 {
   max-width: 900px;
-  margin: 0;
+  margin: 0 auto;
   color: var(--sw-white);
   font-size: clamp(4rem, 7vw, 7rem);
   font-weight: 600;
   letter-spacing: -0.045em;
   line-height: 0.94;
+  text-align: center;
+  text-wrap: balance;
 }
-.hero-title-detail {
+.dot-detail {
   color: var(--sw-orange);
 }
 
@@ -269,12 +271,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 .section-lead h2, .solution h2, .impact h2, .vision h2, .final-cta h2 {
   max-width: 1080px;
-  margin: 0;
+  margin: 0 auto;
   font-size: clamp(3rem, 5.5vw, 5.5rem);
   font-weight: 600;
   letter-spacing: -0.035em;
   line-height: 1.02;
   overflow-wrap: break-word;
+  text-align: center;
   text-wrap: balance;
 }
 
@@ -557,7 +560,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 .button-dark { color: var(--sw-white); background: var(--sw-orange); }
 .button-dark:hover { background: #ff6035; }
-.text-link-dark { color: var(--sw-blue); }
+.text-link-dark { color: var(--sw-white); }
 
 .footer {
   display: grid;

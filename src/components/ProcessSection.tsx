@@ -4,8 +4,8 @@ export function ProcessSection() {
   return (
     <section className="section section-light process" id="como-funciona" aria-labelledby="process-title">
       <div className="section-lead">
-        <p className="eyebrow">Como funciona</p>
-        <h2 id="process-title">Da imagem à inteligência para SST.</h2>
+        <p className="eyebrow">Como funciona.</p>
+        <h2 id="process-title">Da imagem à inteligência para SST<span className='dot-detail'>.</span></h2>
       </div>
       <ol className="process-list">
         {siteContent.process.map(([index, title, description]) => (

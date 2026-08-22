@@ -15,8 +15,8 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
         >
-          <p className="hero-kicker">Visão computacional para SST</p>
-          <h1 id="hero-title">De câmera a prevenção<span className='hero-title-detail'>.</span></h1>
+          <p className="hero-kicker">Visão computacional para SST.</p>
+          <h1 id="hero-title">De câmera a prevenção<span className='dot-detail'>.</span></h1>
           <p className="hero-tagline">A SafeWork transforma vídeo do chão de fábrica em ocorrências, indicadores e ações para sua equipe de SST.</p>
           <div className="hero-actions">
             <WhatsAppLink className="button button-primary" location="hero">
