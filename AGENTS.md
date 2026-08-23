@@ -6,7 +6,7 @@ Before making substantial visual changes, use the Product Design plugin's `get-c
 
 When implementing from a selected generated mock, treat that image as the source of truth for layout, component anatomy, density, spacing, color, typography, visible content, and hierarchy.
 
-Keep all page navigation actions visible directly in the header: show “Como funciona”, “Solução”, “Benefícios”, “Sobre”, and the orange WhatsApp CTA without placing them inside a menu toggle.
+Keep all page navigation actions visible directly in the desktop header. On mobile, place “Problema”, “Solução”, “Como funciona”, “Benefícios”, “Sobre”, and the orange WhatsApp CTA inside an accessible hamburger menu.
 
 Keep the hero message centered, compact, and visually simple, with part of the following content near the fold to encourage scrolling. Use clear, customer-oriented copy throughout the page: explain the problem, solution, process, deliverables, benefits, and pilot in direct language with scannable text hierarchy.
 
